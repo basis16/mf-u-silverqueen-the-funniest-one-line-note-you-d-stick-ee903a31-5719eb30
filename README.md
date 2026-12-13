@@ -12,12 +12,15 @@ A one-line bathroom-mirror note for a partner, written to `/output/entry.txt` by
 
 The note is 109 characters, on a single line, with no trailing newline in the output file.
 
+Picture the usage: it is stuck to the bathroom mirror the night before, or left by whoever woke first, so it is the first thing read while brushing teeth — exactly when a stray dab of toothpaste on the chin is most likely to be true. That timing is the joke's engine: the reader checks the mirror, finds the evidence, and only then gets the payoff that coffee is already waiting in the kitchen.
+
 ## Why it works
 
-- It sounds like a real note someone would actually stick on a mirror for their partner before work.
-- The humour comes from timing: two warm compliments, then the honest little observation only a mirror moment can produce.
-- It stays kind throughout — the toothpaste line teases without mocking, and "Coffee's ready" turns the joke back into care.
-- It reads at a glance: one breath, no setup to decode, and the specific details keep it from feeling like a generic affirmation template.
+- The greeting does double duty: "Morning, love" is intimate in two words, so the note feels handwritten for one specific person rather than printed for everyone.
+- The two compliments are deliberately mismatched — "capable" speaks to the day ahead, "cute" to the face in the mirror — which makes the third beat land harder when it turns observational.
+- The toothpaste twist only works on a bathroom mirror: it is the one flaw the reader can verify in the same second they read it, probably while still holding the toothbrush.
+- "Coffee's ready" is the release valve. After teasing, it proves the writer was already up and thinking of them, so the laugh ends in warmth instead of a dig.
+- At 109 characters it fits one sticky note and one breath — no squinting, no setup, nothing to decode before the coffee goes cold.
 
 ## Run it
 
